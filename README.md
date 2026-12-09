@@ -1,6 +1,8 @@
 # NoCX4
 Remove the CX4 dependency from Mega Man X2!
 
+<img width="758" height="661" alt="MMX2NoCX4" src="https://github.com/user-attachments/assets/5f17c5f9-ffaa-45e6-a396-5781484855db" />
+
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
 If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
@@ -10,7 +12,6 @@ The playable Zero hack by Programer Peru is included as getting to play Zero on 
 NoCX4 also adds a basic save/load system for PCBs that include a battery or flashcarts that can write out srms. The game actually already saves the pass words after each stage, now it just also writes that to SRAM. Note the ROM size is increased to 4MB so if you are planning to burn an EPROM you'll need something like the 27C320. Otherwise the game should be pretty close to the original with only a few minor text changes when playing as Zero. The goal was to keep the gameplay as close as possible to the original so it has not been tested with any other hacks/MSU/etc.
 
 Enjoy!
-
 
 The hack includes a lot of hard work from other modders too. Credits:
 
