@@ -31,22 +31,29 @@ Playable Zero:
 
 <img width="763" height="663" alt="Zero MMX2 Intro" src="https://github.com/user-attachments/assets/f0b30dee-8206-4cc4-b388-f13938f0c52a" />
 
+
 Scaling:
 
 <img width="763" height="663" alt="MMX2 Overdrive Ostrich" src="https://github.com/user-attachments/assets/cb299704-8330-467e-8d52-f0a4afdb3844" />
+
 
 Rotation:
 
 <img width="763" height="663" alt="MMX2 Morph Moth" src="https://github.com/user-attachments/assets/b48d92cc-b375-447e-88b2-ec62b404e432" />
 
+
 Wireframes:
 
 <img width="763" height="663" alt="MMX2 Sword" src="https://github.com/user-attachments/assets/c7243066-a8d1-4dbe-9bdd-36190a187111" />
 
+
 Beam Geometry:
 <img width="763" height="663" alt="MMX2 Sub" src="https://github.com/user-attachments/assets/566e6b26-95c2-49cf-9b12-08095841ac03" />
+
 
 Physics:
 
 <img width="763" height="663" alt="MMX2 Crystal" src="https://github.com/user-attachments/assets/2a3c87e9-e4ef-470c-9268-0e1e22513dbd" />
+
+
 
