@@ -14,5 +14,5 @@ Enjoy!
 Credits:
 EARLYEXIT: MYRIA, TOTAL
 FASTROM: KANDOWONTU
-ZERO: [PROGRAMERPERU]([url](https://www.romhacking.net/community/5795/))
+ZERO: [PROGRAMERPERU]([https://www.romhacking.net/community/5795/])
 ART: CERBERUSRACK, MAVERICKBLUE
