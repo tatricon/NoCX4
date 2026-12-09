@@ -13,6 +13,12 @@ NoCX4 also adds a basic save/load system for PCBs that include a battery or flas
 
 Enjoy!
 
+NoCX4 IPS Patch
+
+MMX2 ROM SHA-1: E3160744BE80529152247379FB1BDBAA83569C38
+
+IPS SHA-1: BCA553093AE54DE9267FB431E6BD8839D6F60875
+
 The hack includes a lot of hard work from other modders too. Credits:
 
 EarlyExit: [Myria and Total](https://github.com/Myriachan/RockmanX2Practice)
@@ -23,9 +29,6 @@ Zero Playable: [Programer Peru](https://www.romhacking.net/community/5795/)
 
 Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery) and [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
 
-MMX2 ROM SHA-1: E3160744BE80529152247379FB1BDBAA83569C38
-
-IPS SHA-1: 
 
 Playable Zero:
 
