@@ -12,7 +12,11 @@ NOCX4 also adds a basic save/load system for PCBs that include a battery or flas
 Enjoy!
 
 Credits:
-EARLYEXIT: MYRIA, TOTAL
+
+EARLYEXIT: [MYRIA, TOTAL](https://github.com/Myriachan/RockmanX2Practice)
+
 FASTROM: KANDOWONTU
+
 ZERO: [PROGRAMERPERU]([url]https://www.romhacking.net/community/5795/)
+
 ART: CERBERUSRACK, MAVERICKBLUE
