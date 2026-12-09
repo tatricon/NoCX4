@@ -13,10 +13,10 @@ Enjoy!
 
 Credits:
 
-EARLYEXIT: [MYRIA, TOTAL](https://github.com/Myriachan/RockmanX2Practice)
+EARLYEXIT: [MYRIA; TOTAL](https://github.com/Myriachan/RockmanX2Practice)
 
-FASTROM: KANDOWONTU
+FASTROM: [KANDOWONTU](https://github.com/kandowontu2/)
 
-ZERO: [PROGRAMERPERU]([url]https://www.romhacking.net/community/5795/)
+ZERO: [PROGRAMERPERU](https://www.romhacking.net/community/5795/)
 
-ART: CERBERUSRACK, MAVERICKBLUE
+ART: [CERBERUSRACK]([url](https://www.deviantart.com/cerberus-rack/gallery)); [MAVERICKBLUE](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
