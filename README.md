@@ -5,14 +5,14 @@ This is a version of Mega Man X2 that will run without the need for the CX4 GPU 
 
 If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
 
-The playable Zero hack by Programer Peru is included as getting to play as Zero on an actual SNES/cart was the motivation for creating the NoCX4 hack in the first place. And this lets you do that without having to cannibalize a real MMX2/3 game! You can toggle X/Zero on the start screen by pressing 'SELECT'. The FastROM hack by kandowontu is also incorporated to try to help boost the performance (although it still runs rather slow at some parts). The EarlyExit hack made testing easier but makes a nice quality of life improvement and was left in.
+The playable Zero hack by Programer Peru is included as getting to play Zero on actual an SNES/cart was the motivation for creating the NoCX4 hack in the first place. And this lets you do that without having to cannibalize a real MMX2/3 game! You can toggle X/Zero on the start screen by pressing 'SELECT'. The FastROM hack by kandowontu is also incorporated to try to help boost the performance (although it still runs rather slow at some parts). The EarlyExit hack made testing easier but makes a nice quality of life improvement and was left in.
 
-NoCX4 also adds a basic save/load system for PCBs that include a battery or flashcarts that can write out srms. The game actually already saves the pass words after each stage, now it just also writes that to SRAM. Note the ROM size is increased to 4MB so if you are planning to burn an EPROM you'll need something like the 27C320. Otherwise the game should be pretty close to the original with only a few minor text changes when playing as Zero. The goal was to keep the game as close as possible to the original so it has not been tested with any other hacks/MSU/etc.
+NoCX4 also adds a basic save/load system for PCBs that include a battery or flashcarts that can write out srms. The game actually already saves the pass words after each stage, now it just also writes that to SRAM. Note the ROM size is increased to 4MB so if you are planning to burn an EPROM you'll need something like the 27C320. Otherwise the game should be pretty close to the original with only a few minor text changes when playing as Zero. The goal was to keep the gameplay as close as possible to the original so it has not been tested with any other hacks/MSU/etc.
 
 Enjoy!
 
 
-The hack includes a lot of hard work from other modders. Credits:
+The hack includes a lot of hard work from other modders too. Credits:
 
 EarlyExit: [Myria and Total](https://github.com/Myriachan/RockmanX2Practice)
 
