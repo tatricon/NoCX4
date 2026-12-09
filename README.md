@@ -1,5 +1,5 @@
 # NoCX4
-Removes the CX4 dependency from Mega Man X2
+Remove the CX4 dependency from Mega Man X2!
 
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
