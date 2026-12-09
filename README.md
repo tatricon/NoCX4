@@ -20,4 +20,4 @@ FastROM: [kandowontu](https://github.com/kandowontu2/)
 
 Zero Playable: [Programer Peru](https://www.romhacking.net/community/5795/)
 
-Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery); [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
+Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery) and [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
