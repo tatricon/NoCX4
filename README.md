@@ -11,12 +11,13 @@ NOCX4 also adds a basic save/load system for PCBs that include a battery or flas
 
 Enjoy!
 
-Credits:
 
-EARLYEXIT: [MYRIA; TOTAL](https://github.com/Myriachan/RockmanX2Practice)
+The hack includes a lot of hard work from other modders. Credits:
 
-FASTROM: [KANDOWONTU](https://github.com/kandowontu2/)
+EarlyExit: [Myria and Total](https://github.com/Myriachan/RockmanX2Practice)
 
-ZERO: [PROGRAMERPERU](https://www.romhacking.net/community/5795/)
+FastROM: [kandowontu](https://github.com/kandowontu2/)
 
-ART: [CERBERUSRACK]([url](https://www.deviantart.com/cerberus-rack/gallery)); [MAVERICKBLUE](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
+Zero Playable: [Programer Peru](https://www.romhacking.net/community/5795/)
+
+Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery); [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
