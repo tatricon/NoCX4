@@ -1,6 +1,16 @@
 # NoCX4
 Removes the CX4 dependency from Mega Man X2
 
+This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
-<img width="465" height="358" alt="Mega_Man_X2_-_Zero_-_No_CX4" src="https://github.com/user-attachments/assets/beb55321-bd0a-4e8f-984d-02e99a7cb0db" />
+If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
 
+The playable Zero hack is included as getting to play as Zero on an actual SNES/cart was the motivation for creating the NOCX4 hack in the first place. And this lets you do that without having to cannibalize a real MMX2/3 game! You can toggle X/Zero on the start screen by pressing 'SELECT'. The fastROM hack by KANDOWONTU is also incorporated to try to help boost the performance (although it still runs rather slow at some parts). The EARLYEXIT hack made testing easier but makes a nice quality of life improvement and was left in. NOCX4 also adds a basic save/load system for PCBs that include a battery or flashcarts that can write out srms. The game actually already saves the pass words after each stage, now it just also writes that to SRAM. Note the ROM size is increased to 4MB so if you are planning to burn an EPROM you'll need something like the 27C320. Otherwise the game should be pretty close to the original with only a few minor text changes when playing as Zero. The goal was to keep the game as close as possible to the original so it has not been tested with any other hacks/MSU/etc.
+
+Enjoy!
+
+Credits:
+EARLYEXIT: MYRIA, TOTAL
+FASTROM: KANDOWONTU
+ZERO: PROGRAMERPERU
+ART: CERBERUSRACK, MAVERICKBLUE
