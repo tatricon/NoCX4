@@ -22,3 +22,16 @@ FastROM: [kandowontu](https://github.com/kandowontu2/)
 Zero Playable: [Programer Peru](https://www.romhacking.net/community/5795/)
 
 Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery) and [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
+
+MMX2 ROM SHA-1: E3160744BE80529152247379FB1BDBAA83569C38
+
+IPS SHA-1: 
+
+Playable Zero:
+<img width="763" height="663" alt="Zero MMX2 Intro" src="https://github.com/user-attachments/assets/f0b30dee-8206-4cc4-b388-f13938f0c52a" />
+
+NoCX4 Scaling:
+<img width="763" height="663" alt="MMX2 Overdrive Ostrich" src="https://github.com/user-attachments/assets/cb299704-8330-467e-8d52-f0a4afdb3844" />
+
+NoCX4 Rotation:
+<img width="763" height="663" alt="MMX2 Morph Moth" src="https://github.com/user-attachments/assets/b48d92cc-b375-447e-88b2-ec62b404e432" />
