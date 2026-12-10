@@ -52,6 +52,7 @@ Wireframes:
 
 
 Beam Geometry:
+
 <img width="763" height="663" alt="MMX2 Sub" src="https://github.com/user-attachments/assets/566e6b26-95c2-49cf-9b12-08095841ac03" />
 
 
