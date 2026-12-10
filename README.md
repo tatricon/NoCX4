@@ -17,8 +17,6 @@ Enjoy!
 
 MMX2 ROM SHA-1: 637079014421563283CDED6AEAA0604597B2E33C
 
-IPS SHA-1: A12C6CBB9A53DEFF7D9DC5A89FADA98D482489AB
-
 The hack includes a lot of hard work from other modders too. Credits:
 
 EarlyExit: [Myria and Total](https://github.com/Myriachan/RockmanX2Practice)
