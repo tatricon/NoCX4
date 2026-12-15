@@ -1,8 +1,8 @@
 # NoCX4
-Remove the CX4 dependency from Mega Man X2!
+Remove the CX4 dependency from Mega Man X2/3!
 
 <img width="758" height="661" alt="MMX2NoCX4" src="https://github.com/user-attachments/assets/5f17c5f9-ffaa-45e6-a396-5781484855db" />
-
+**Mega Man X2**
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
 If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
@@ -26,7 +26,6 @@ FastROM: [kandowontu](https://github.com/kandowontu2/)
 Zero Playable: [Programer Peru](https://www.romhacking.net/community/5795/)
 
 Art: [Cerberus-rack](https://www.deviantart.com/cerberus-rack/gallery) and [MaverickBlue](https://www.deviantart.com/maverickblue/art/Zero-X2-extended-sprites-sheet-1-Updated-719876833)
-
 
 Playable Zero:
 
@@ -62,4 +61,15 @@ Physics:
 <img width="763" height="663" alt="MMX2 Crystal" src="https://github.com/user-attachments/assets/2a3c87e9-e4ef-470c-9268-0e1e22513dbd" />
 
 
+**Mega Man X3**
+_Coming Soon!_
 
+The hack includes a lot of hard work from other modders too. Credits:
+
+Zero Project: [Justin3009](https://github.com/justin3009/MMX3-ZeroProject)
+
+Buster: Tsuraranoma
+
+Dialogue: ShadowMH
+
+Art: [Metalwario64](https://www.deviantart.com/metalwario64)
