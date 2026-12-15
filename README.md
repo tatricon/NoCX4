@@ -63,6 +63,12 @@ Physics:
 <img width="763" height="663" alt="MMX2 Crystal" src="https://github.com/user-attachments/assets/2a3c87e9-e4ef-470c-9268-0e1e22513dbd" />
 
 
+Boxed:
+
+<img width="869" height="622" alt="MMX2_NoCX4_BOX" src="https://github.com/user-attachments/assets/f8c70b2b-fed0-4591-9fb3-27e44b2c72d4" />
+
+
+
 **Mega Man X3**
 
 _Coming Soon!_
