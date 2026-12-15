@@ -65,7 +65,7 @@ Physics:
 
 Boxed:
 
-<img max-width="600" alt="MMX2_NoCX4_BOX" src="https://github.com/user-attachments/assets/f8c70b2b-fed0-4591-9fb3-27e44b2c72d4" />
+<img width="600" alt="MMX2_NoCX4_BOX" src="https://github.com/user-attachments/assets/f8c70b2b-fed0-4591-9fb3-27e44b2c72d4" />
 
 
 
