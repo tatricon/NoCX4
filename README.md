@@ -1,7 +1,7 @@
 # NoCX4
 Remove the CX4 dependency from Mega Man X2/3!
 
-<img width="758" height="661" alt="MMX2NoCX4" src="https://github.com/user-attachments/assets/5f17c5f9-ffaa-45e6-a396-5781484855db" />
+<img width="600" alt="MMX2NoCX4" src="https://github.com/user-attachments/assets/5f17c5f9-ffaa-45e6-a396-5781484855db" />
 
 **Mega Man X2**
 
