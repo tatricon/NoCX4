@@ -82,7 +82,9 @@ The Zero Project mod already includes a comprehensive save/load system, NoCX4 ju
 
 Enjoy!
 
-Most of this hack relies on the hard work of the Zero Project modders:
+MMX3 ROM SHA-1: B226F7EC59283B05C1E276E2F433893F45027CAC
+
+This hack relies on the hard work of the Zero Project modders:
 
 Zero Project: [Justin3009](https://github.com/justin3009/)
 
