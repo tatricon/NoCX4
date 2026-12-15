@@ -76,7 +76,7 @@ _Coming Soon!_
 
 This is a version of Mega Man X3 that will run without the need for the CX4 GPU on the cart. Like X2, it runs substantially slower and with comparable but slightly worse effects.
 
-It is based on [Zero Project 4.8]([url](https://github.com/justin3009/MMX3-ZeroProject)) which already includes a huge number of improvements to the game. Like with the NoCX4 for Mega Man X2, you probably don't need/want this hack if you're using an emulator. But NoCX4 will allow you to burn the game onto actual EPROMs or flashcarts. It uses most of the same workarounds and rewritten math as X2.
+It is based on [Zero Project 4.8](https://github.com/justin3009/MMX3-ZeroProject) which already includes a huge number of improvements to the game. Like with the NoCX4 for Mega Man X2, you probably don't need/want this hack if you're using an emulator. But NoCX4 will allow you to burn the game onto actual EPROMs or flashcarts. It uses most of the same workarounds and rewritten math as X2.
 
 The Zero Project mod already includes a comprehensive save/load system, NoCX4 just modifies it slightly so it now works on PCBs that include a battery or flashcarts that can write out srms (which the actual Mega Man X2/3 games do not). Like X2, the ROM size is increased to 4MB. It has been tested on a [SNES Blaster](https://retrostage.net/?product=snes-blaster) cart and should be compatible with other similar carts. The goal was to keep the gameplay as close as possible to the Project Zero mod, so it has not been tested with any other hacks/MSU/etc. beyond that.
 
