@@ -1,13 +1,12 @@
 # NoCX4
 Remove the CX4 dependency from Mega Man X2/3!
-
+<br />
 <img width="600" alt="MMX2NoCX4" src="https://github.com/user-attachments/assets/5f17c5f9-ffaa-45e6-a396-5781484855db" />
-
-
+<br />
 <img width="300" alt="X2" src="https://github.com/user-attachments/assets/2797de22-32c8-4ad0-b985-137785249889" />
-
+<br />
 **Mega Man X2**
-
+<br />
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
 If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
@@ -69,12 +68,11 @@ Boxed:
 <img width="600" alt="MMX2_NoCX4_BOX" src="https://github.com/user-attachments/assets/f8c70b2b-fed0-4591-9fb3-27e44b2c72d4" />
 <img width="600" alt="MMX2_NoCX4_BOX_BACK" src="https://github.com/user-attachments/assets/512f6bcb-6f5f-4d4e-a48a-d50f947a16ef" />
 
-
+<br />
 <img width="300" alt="X3" src="https://github.com/user-attachments/assets/74d06610-297e-42e3-862a-e66846c87e31" />
-
-
+<br />
 **Mega Man X3**
-
+<br />
 [MMX3 NoCX4](https://github.com/tatricon/NoCX4/releases/download/1.02/MMX3_NoCX4.ips)
 
 This is a version of Mega Man X3 that will run without the need for the CX4 GPU on the cart. It runs substantially slower and with comparable but slightly worse effects.
