@@ -5,6 +5,7 @@ Remove the CX4 dependency from Mega Man X2/3!
 <br />
 <img width="300" alt="X2" src="https://github.com/user-attachments/assets/2797de22-32c8-4ad0-b985-137785249889" />
 <br />
+<br />
 **Mega Man X2**
 <br />
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
