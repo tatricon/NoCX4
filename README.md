@@ -7,7 +7,7 @@ Remove the CX4 dependency from Mega Man X2/3!
 <br />
 <br />
 **Mega Man X2**
-<br />
+
 This is a version of Mega Man X2 that will run without the need for the CX4 GPU on the cart. Who doesn't want substantially less performance, fewer fps, and more lag than the original?
 
 If you're using an emulator this hack probably doesn't matter, but this allows the game to be burned onto actual EPROMs or flashcarts and still be playable. Sprite handling and all (most) of the math the CX4 does for the game has been simplified and rewritten for the SNES's CPU.
@@ -75,9 +75,6 @@ Boxed:
 
 
 **Mega Man X3**
-
-<br />
-
 
 This is a version of Mega Man X3 that will run without the need for the CX4 GPU on the cart. It runs substantially slower and with comparable but slightly worse effects.
 
