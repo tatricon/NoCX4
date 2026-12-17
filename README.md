@@ -92,4 +92,17 @@ Buster: Tsuraranoma
 
 Dialogue: ShadowMH
 
+
 Art: [Metalwario64](https://www.deviantart.com/metalwario64)
+
+Searchlights:
+
+<img width="600" alt="MMX3_NoCX4_Searchlight" src="https://github.com/user-attachments/assets/e052f509-177f-4323-9713-bb0ab8d9a91f" />
+
+
+
+
+Wireframes:
+
+<img width="600" alt="MMX3_NoCX4_BH_Wireframe" src="https://github.com/user-attachments/assets/f9709b6c-9d77-466c-8c33-aaa6c45c2131" />
+
