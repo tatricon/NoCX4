@@ -17,7 +17,7 @@ NoCX4 also adds a basic save/load system for PCBs that include a battery or flas
 
 Enjoy!
 
-[MMX2 NoCX4](https://github.com/tatricon/NoCX4/releases/download/1.02/NoCX4.ips)
+[MMX2 NoCX4](https://github.com/tatricon/NoCX4/releases/download/1.02/MMX2_NoCX4.ips)
 
 MMX2 ROM SHA-1: 637079014421563283CDED6AEAA0604597B2E33C
 
